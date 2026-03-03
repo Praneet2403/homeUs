@@ -1,0 +1,121 @@
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#5e30e8",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#151121",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Memory Wall - HOME, Us.</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+<div class="relative flex min-h-screen w-full flex-col max-w-md mx-auto bg-background-light dark:bg-background-dark">
+<!-- Header -->
+<header class="sticky top-0 z-20 flex items-center justify-between bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md p-6">
+<h1 class="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100">HOME, Us.</h1>
+<button class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined">add</span>
+</button>
+</header>
+<!-- Memory Grid -->
+<main class="flex-1 px-4 pb-24">
+<div class="grid grid-cols-2 gap-3">
+<!-- Image Card -->
+<div class="group relative aspect-square overflow-hidden rounded-xl bg-slate-200 dark:bg-slate-800">
+<img alt="Happy family laughing together in a kitchen" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Happy family laughing together in a kitchen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgCxVQ35DZOUxJb5okbTofqbY2VEeRmMPJ2s1a5XQbZYKULxbcDDn-bPOmOED8hUT_38oGfUq92NwXsCdXS6tASJTx-f6XEa-tHOPQshAj3WNnjaixD-xMMy8E2iBIHfO9CVo_4AsIQRP1SdC3v_KMp3QdoYuzqcVOl4XVUVOvwuabuSo-X6GGAQFvR8lYOjdQUPAt3bKU2bJwtKbriuxGrEAHqXJ40QeBhF9NwO3oRdVAux0P0mdG0fLwAwM0Ykg_Nxy4lQjMuNU"/>
+</div>
+<div class="group relative aspect-square overflow-hidden rounded-xl bg-slate-200 dark:bg-slate-800">
+<img alt="Friends enjoying a sunset picnic outdoors" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Friends enjoying a sunset picnic outdoors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARAcuhAyrthaMV20eyXxBQElqCoS6Bgs-zZl_pprw7cpqdvfAJaCh3tK3Cmx27dawQJbrpfllcM6k2V-XJRJj4SBO0o3ZxJTfnxgujwqNbHBCamcSUIeE-ZPFYdcf0Lvs9mLZR7J_nZYY1XB4LTpPRkxB0cvVwgrx3ESXa-Vo4ouU3vvfp3Y1-l5nuZ8jqHsBr5ab9fzKl0xv8PSerEZUDMWh8TcJii0F0t6n9sXEF1tIH_-geMbML1BvjkWntGpE4ce3176pMrW4"/>
+</div>
+<div class="group relative aspect-[3/4] col-span-2 overflow-hidden rounded-xl bg-slate-200 dark:bg-slate-800">
+<img alt="Cozy living room with warm lighting" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Cozy living room with warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCG0ZBifkiMp9RlzAc94Tuqp2rFyLgMUhOmTZfmj6h8WMF7iIyxXGT8CTMJuXMsH1hnfzL2OvXb9hFLDwnN3yJ_PXj520uH4UOTQlD8cxUL5i3qMR15HkhYAWj04v9y5Za5WFC_KPTBs5hKcruG04brsndylxQq6plBr0bTT0i2yWNqzqxvwpLpXEiSUlRcywkj5184cfp0zayn-JCZn8qnGl9F0yDI6TdLwmFPwm1psgCYBMgv8FM3HiQaZbtsq2ne3RZodKZA7t4"/>
+</div>
+<div class="group relative aspect-square overflow-hidden rounded-xl bg-slate-200 dark:bg-slate-800">
+<img alt="Morning coffee on a wooden table" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Morning coffee on a wooden table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrMw-Vv_J7FaI866tnL4mFRmV8d5WIwHh7-XLa1ypFgJ31b3y_YHpmK9mGhbLXWW6S85lfLEAPxvzvrgHRk5UHE31SxLgkVaOm5a8uI-TnFXoXbrPCCN5TXqVklz4TehNQpVFs_v9yFO0VvVTKg2TDcsqSkQxm1_6YG_AYZhODCxnmo-ccANfoaW3MRTaBluE4F1Dvjotvwz6AwH4u4Ue1Ff1DNlyQPCvIpopEjyfUCMRv8MTuoXebld6IPmmEL0F61Kv_Hx9eE-c"/>
+</div>
+<div class="group relative aspect-square overflow-hidden rounded-xl bg-slate-200 dark:bg-slate-800">
+<img alt="Close up of blooming flowers indoors" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Close up of blooming flowers indoors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhqHE_mnYNk0ukL9iRtvVCVPJQ800eXGI0JkhbKvqCOm1L06XwdqQFHrZLO-4fVcG56A0m0tT3UzRuzYqMDB9y-ZZdLB6Gp3Oxh6xkIU290GLwXqqsmNbxI38dRn1vpL3ObnseSyE-lXg28JsKSvH0IqJGCbAfgV28RifT8ok3y-wGZ-X45f7S7fCOPAiJWuU94nqrBHpKHn5vMCBWNMGLPKGhzAXD6bslyjJYzaZKFG8kIPJJeMNR54A-1htRbcqJWORC7QBuysA"/>
+</div>
+<div class="group relative aspect-square overflow-hidden rounded-xl bg-slate-200 dark:bg-slate-800">
+<div class="h-full w-full bg-gradient-to-br from-primary/40 to-primary/10 flex items-center justify-center p-4" data-alt="Abstract purple gradient pattern">
+<span class="text-xs font-semibold text-primary uppercase tracking-wider">Summer '23</span>
+</div>
+</div>
+<div class="group relative aspect-square overflow-hidden rounded-xl bg-slate-200 dark:bg-slate-800">
+<img alt="Scenic mountain landscape at dusk" class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Scenic mountain landscape at dusk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvPxgmE3rhc94sgwoSg1VuhLz5N5_GbDqEqfSiyLoypE0mcXR9eYks7JWf6bYJz7oq3qchqCPTQTWkDCUTYibcr0K8r1RL2NzEb8tnP6CkNyEK8POnyTuQtEYFwVaxokcyrkug5vWjj0dQ0n1oThACssCwSYy4Q9t2vlRyWogkDsBxzHZ3Wgjx4AAWlfqf-o0yvzN-maFmkFwmhHqsd7mJCp-iw_SlLOVg-Nv5yFavWKrS-uWtVdo6PibX3Cun-aXmLZ3e3wynQgk"/>
+</div>
+</div>
+</main>
+<!-- Modal Overlay (Mock state: Visible) -->
+<div class="fixed inset-0 z-50 flex flex-col justify-end bg-slate-900/40 backdrop-blur-sm">
+<!-- Modal Content -->
+<div class="relative w-full max-w-md mx-auto bg-white dark:bg-slate-900 rounded-t-xl overflow-hidden shadow-2xl">
+<!-- Drag Handle -->
+<div class="flex h-6 w-full items-center justify-center">
+<div class="h-1.5 w-12 rounded-full bg-slate-200 dark:bg-slate-700"></div>
+</div>
+<div class="px-6 pt-4 pb-12">
+<div class="flex justify-between items-start mb-4">
+<h3 class="text-xl font-bold text-slate-900 dark:text-slate-100">Sunday Mornings</h3>
+<button class="text-slate-400 dark:text-slate-500">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<p class="text-slate-600 dark:text-slate-400 leading-relaxed">
+                        Nothing beats the smell of fresh coffee and the quiet light of the living room before everyone else wakes up. This was taken just after the sun hit the monstera plant.
+                    </p>
+<div class="mt-8 flex gap-3">
+<div class="flex -space-x-2">
+<div class="h-8 w-8 rounded-full border-2 border-white dark:border-slate-900 bg-primary/20 flex items-center justify-center overflow-hidden">
+<img alt="User avatar" data-alt="User profile photo avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbKiq9MXRWZEshzD_KuQ3dFb4VEVyXH1H4i-Dd7ioSTFWVW-8s7N-8JQQD8Z2akdMH3tBfrjeM4CdB9cVP174RJ0gyFhGl5kVqfVgs1_mi6VVpixIj1KsYSjWvhbkzVOMAMmzwmRsok4l7u8XkV17-zL-mLEFuGug9Quij7tWk7U9g8it3SbU_0qVsu0hfbxrAahowZwvP2nk84N5-KJuzzjPzuZm-PARvWHvgS4lfbnwAVyuYfHTtok68XHtF3iHSUYnJkv2XFMg"/>
+</div>
+<div class="h-8 w-8 rounded-full border-2 border-white dark:border-slate-900 bg-primary/20 flex items-center justify-center overflow-hidden">
+<img alt="User avatar" data-alt="Another user profile photo avatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7tHMq9T20BYtgGXkRRPcZ2PitH7G-_rqHcdz3OjHEzuPB1OUS6-MPgFmRQ7vXP4d8JC0Hupv-uIB20_ciugoVi-dNdu39lASvo2SbIw5iyvrgC_UQXc5lVW_rtROeEz84f3cXyWfPezfLni9VHajEtqki1U62BbWmgIMYUTraJsVCJSf7OqbWf1V0R7ZjgmOoZkN3JTlKvfQryQT1fSSdLptVmmZCAqc8hMieVkIhQMydSoRAScn3GPqU6bgybEVts-vYD8-Mdh4"/>
+</div>
+</div>
+<span class="text-sm text-slate-500 self-center">Shared with 2 others</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 left-1/2 z-40 w-full max-w-md -translate-x-1/2 border-t border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-slate-900/90 backdrop-blur-lg px-6 py-3 pb-8">
+<div class="flex justify-around items-center">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined">grid_view</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Wall</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">explore</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Map</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Profile</span>
+</a>
+</div>
+</nav>
+</div>
+</body></html>

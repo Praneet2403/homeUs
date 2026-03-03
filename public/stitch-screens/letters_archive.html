@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#5e30e8",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#151121",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Letters Archive - Us.</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Header Section -->
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-6 pt-8 pb-4">
+<div class="flex items-center justify-between mb-6">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">auto_stories</span>
+</div>
+<h1 class="text-xl font-bold tracking-tight">Letters Archive</h1>
+</div>
+<button class="p-2 rounded-full hover:bg-primary/10 text-slate-600 dark:text-slate-400 transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+<!-- Filter Tabs -->
+<div class="flex gap-2 overflow-x-auto no-scrollbar pb-2">
+<button class="px-5 py-2 rounded-full bg-primary text-white text-sm font-semibold whitespace-nowrap">All Letters</button>
+<button class="px-5 py-2 rounded-full bg-primary/10 text-primary text-sm font-semibold whitespace-nowrap">Revealed</button>
+<button class="px-5 py-2 rounded-full bg-primary/10 text-primary text-sm font-semibold whitespace-nowrap">Waiting</button>
+<button class="px-5 py-2 rounded-full bg-primary/10 text-primary text-sm font-semibold whitespace-nowrap">Saved</button>
+</div>
+</header>
+<!-- Content List -->
+<main class="flex-1 px-6 space-y-4 pb-32">
+<!-- Letter Card 1 -->
+<div class="bg-white dark:bg-slate-900/50 p-5 rounded-xl border border-primary/5 shadow-sm hover:shadow-md transition-shadow group">
+<div class="flex justify-between items-start mb-3">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-widest text-slate-400 dark:text-slate-500 font-bold mb-1">Oct 24 • From You</span>
+<h3 class="text-lg font-bold leading-tight group-hover:text-primary transition-colors">The quiet moments in the kitchen</h3>
+</div>
+<div class="px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold rounded-full uppercase tracking-tighter">Held &amp; Understood</div>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm line-clamp-2 mb-4 leading-relaxed">
+                I was thinking about how you always start humming when you're making coffee in the morning. It's the small things that...
+            </p>
+<div class="flex items-center justify-between">
+<div class="flex -space-x-2">
+<div class="w-7 h-7 rounded-full border-2 border-white dark:border-slate-800 bg-slate-200 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Profile photo of a smiling woman" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLWbGmVqjqnnlBHSAQyntQfoDSeO_3gaTVaWaxT0aowcWx5leRQhn7v9bnAUg28VZ-1VDLpMwBMHOFcseTv0jBmdwJY7OuXUbwLpH515x7WtsI98aj533y-C17JEwVqjPjHhI9dQQZ81tkWO8h5_9ZAHJwwDg2NrjbpAeMK7AnpvGfHa4DuVoK6rQbcMbHutwPs1tMiPrdjk0fEIJXdjaVGtA1q5L7JxTG67mwunXYaB0cIDUE0xX4hQzCYiZR3RUSDWJKSdLYHCw"/>
+</div>
+</div>
+<button class="flex items-center gap-2 text-primary text-sm font-bold">
+                    Read Letter
+                    <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Letter Card 2 -->
+<div class="bg-white dark:bg-slate-900/50 p-5 rounded-xl border border-primary/5 shadow-sm hover:shadow-md transition-shadow group">
+<div class="flex justify-between items-start mb-3">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-widest text-slate-400 dark:text-slate-500 font-bold mb-1">Oct 22 • From Her</span>
+<h3 class="text-lg font-bold leading-tight group-hover:text-primary transition-colors">A note for later</h3>
+</div>
+<div class="px-3 py-1 bg-amber-100 dark:bg-amber-900/30 text-amber-600 dark:text-amber-400 text-[10px] font-bold rounded-full uppercase tracking-tighter">Revealed</div>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm line-clamp-2 mb-4 leading-relaxed">
+                Sometimes I find it hard to say these things out loud, so I'm writing them down here for you to find when you need them...
+            </p>
+<div class="flex items-center justify-between">
+<div class="flex -space-x-2">
+<div class="w-7 h-7 rounded-full border-2 border-white dark:border-slate-800 bg-slate-200 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Profile photo of a handsome man" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOtVNbASqjf9aQsz007BDVc87SECYXYAR525eBcpP9HMy0S2IdfE0Xq3-U4ABe-wwm3XrQC9jM9ePmVgQV6bhekBzDAXIKb3c4uH3LjIR55DNuftRqnKIApzpAiqrrJJ8tJN-DzOqIwDhbg4GydbEaVFvH_4brqVF2_833NycSfllhAW2-zAgjKDOWDdHmBrHsOfUF9wBfU5SaLsTeg3WBZbdnQBnqEwfvY4eY94D6TChIrmtoQVusLTOX2Oh9fxuIpD-aJF6C-WI"/>
+</div>
+</div>
+<button class="flex items-center gap-2 text-primary text-sm font-bold">
+                    Read Letter
+                    <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Letter Card 3 (Waiting) -->
+<div class="bg-slate-200/30 dark:bg-slate-800/20 p-5 rounded-xl border border-dashed border-slate-300 dark:border-slate-700">
+<div class="flex justify-between items-start mb-3">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-widest text-slate-400 dark:text-slate-500 font-bold mb-1">Oct 20 • From You</span>
+<h3 class="text-lg font-bold leading-tight text-slate-400 dark:text-slate-600 italic">Hidden message...</h3>
+</div>
+<div class="px-3 py-1 bg-slate-200 dark:bg-slate-800 text-slate-500 dark:text-slate-400 text-[10px] font-bold rounded-full uppercase tracking-tighter">Waiting, Gently</div>
+</div>
+<div class="flex items-center gap-2 text-slate-400 dark:text-slate-600 text-sm mb-4">
+<span class="material-symbols-outlined text-base">lock</span>
+<span>Unlocks in 2 days</span>
+</div>
+<div class="h-1 bg-slate-200 dark:bg-slate-800 rounded-full w-full">
+<div class="h-1 bg-primary rounded-full w-2/3"></div>
+</div>
+</div>
+<!-- Letter Card 4 -->
+<div class="bg-white dark:bg-slate-900/50 p-5 rounded-xl border border-primary/5 shadow-sm hover:shadow-md transition-shadow group">
+<div class="flex justify-between items-start mb-3">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-widest text-slate-400 dark:text-slate-500 font-bold mb-1">Oct 18 • From Her</span>
+<h3 class="text-lg font-bold leading-tight group-hover:text-primary transition-colors">Our weekend in the city</h3>
+</div>
+<div class="px-3 py-1 bg-primary/10 text-primary text-[10px] font-bold rounded-full uppercase tracking-tighter">Held &amp; Understood</div>
+</div>
+<div class="w-full h-32 rounded-lg mb-4 overflow-hidden relative">
+<img class="w-full h-full object-cover" data-alt="Sunset over a city skyline with bridge" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBML8kdyTdqFRFRN-pMzFGFoTiimDRBSdDv0fYV5K9jmCmYrN1V20EOD6VragZvtsafpjrLq7BsvbK543wnTb50vKo_R-Tw5Ccl1ec2RvhyLPi59wdRXxnQBYQmQi3GdU90i8YyZ9zpqyz_mFI3RIRwoSNKHlj5IAAstu8aVyeBcLoVcIew-9UTrhMPi3CETN2H9JHLrrvN5R4JFNCZZmIb_ZQGoh28HXYhRPrKUipxRrrX3Ipuj3pXL2X3NDepbIW7dp2gcn49m5M"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+</div>
+<p class="text-slate-500 dark:text-slate-400 text-sm line-clamp-2 mb-4 leading-relaxed">
+                Looking at these photos makes me miss that rainy afternoon. Even though we got soaked, I wouldn't trade it for...
+            </p>
+<div class="flex items-center justify-between">
+<div class="flex -space-x-2">
+<div class="w-7 h-7 rounded-full border-2 border-white dark:border-slate-800 bg-slate-200 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Profile photo of a woman" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwO3A2brrxNnT97E2oU2_UCZ7eHRG_8w47ly_vyax2h_4mH6BIHISdU1rY2TKSDdmc6uh0ERr1cUIkBpWgMGKAvvgPUjRkvtGbEPeHML4RaZDpI5hfQMGezxtt3FZeLmPQEbGsbs11Ajrw2kQUS7PkxgW7jUlrKPoFs-NfOc7ru7LQ_BE3frKKQ10eK5J92u4lJhoSVrkP_zhNDl7gWGFAXBojTOij4W1bwvCV7oe_e1HMapPM29UPxIhh5Po0wU3CTo3QLjQfhnI"/>
+</div>
+</div>
+<button class="flex items-center gap-2 text-primary text-sm font-bold">
+                    Read Letter
+                    <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</main>
+<!-- Bottom Action & Navigation -->
+<div class="fixed bottom-0 left-0 right-0 z-20">
+<!-- Floating Action Button -->
+<div class="flex justify-center -mb-8 px-6">
+<button class="bg-primary text-white shadow-xl shadow-primary/30 px-8 py-4 rounded-full flex items-center gap-2 font-bold transform hover:scale-105 active:scale-95 transition-all">
+<span class="material-symbols-outlined">edit_note</span>
+                New Letter
+            </button>
+</div>
+<!-- Bottom Navigation Bar -->
+<nav class="bg-white dark:bg-background-dark border-t border-slate-200 dark:border-slate-800 px-6 pt-10 pb-6">
+<div class="flex items-center justify-between">
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-bold">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined">mail</span>
+<span class="text-[10px] font-bold">Letters</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<span class="text-[10px] font-bold">Us.</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold">Profile</span>
+</a>
+</div>
+</nav>
+</div>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</body></html>

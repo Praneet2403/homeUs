@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#5e30e8",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#151121",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full max-w-md mx-auto flex-col bg-white dark:bg-background-dark overflow-x-hidden shadow-2xl">
+<!-- Top Navigation -->
+<div class="flex items-center bg-white dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-primary/10">
+<div class="text-primary flex size-12 shrink-0 items-center justify-center cursor-pointer hover:bg-primary/5 rounded-full transition-colors">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</div>
+<h2 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center pr-12">HOME, Us.</h2>
+</div>
+<div class="flex flex-col gap-6 p-4 pb-24">
+<!-- Section 1: What happened -->
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-2 px-1">
+<span class="material-symbols-outlined text-primary text-xl">event_note</span>
+<h3 class="text-slate-900 dark:text-slate-100 text-base font-bold leading-tight tracking-tight">What happened</h3>
+</div>
+<label class="flex flex-col w-full">
+<textarea class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-slate-900 dark:text-slate-100 focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-primary/20 bg-primary/5 focus:border-primary min-h-[100px] placeholder:text-slate-400 p-4 text-sm font-normal leading-relaxed" placeholder="Describe the event in your own words..."></textarea>
+</label>
+</div>
+<!-- Section 2: How I felt -->
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-2 px-1">
+<span class="material-symbols-outlined text-primary text-xl">mood</span>
+<h3 class="text-slate-900 dark:text-slate-100 text-base font-bold leading-tight tracking-tight">How I felt</h3>
+</div>
+<label class="flex flex-col w-full">
+<textarea class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-slate-900 dark:text-slate-100 focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-primary/20 bg-primary/5 focus:border-primary min-h-[100px] placeholder:text-slate-400 p-4 text-sm font-normal leading-relaxed" placeholder="Share your emotions honestly..."></textarea>
+</label>
+</div>
+<!-- Section 3: What I needed -->
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-2 px-1">
+<span class="material-symbols-outlined text-primary text-xl">volunteer_activism</span>
+<h3 class="text-slate-900 dark:text-slate-100 text-base font-bold leading-tight tracking-tight">What I needed</h3>
+</div>
+<label class="flex flex-col w-full">
+<textarea class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-slate-900 dark:text-slate-100 focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-primary/20 bg-primary/5 focus:border-primary min-h-[100px] placeholder:text-slate-400 p-4 text-sm font-normal leading-relaxed" placeholder="What support or understanding were you looking for?"></textarea>
+</label>
+</div>
+<!-- Section 4: What I appreciate -->
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-2 px-1">
+<span class="material-symbols-outlined text-primary text-xl">favorite</span>
+<h3 class="text-slate-900 dark:text-slate-100 text-base font-bold leading-tight tracking-tight">What I appreciate about you</h3>
+</div>
+<label class="flex flex-col w-full">
+<textarea class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-xl text-slate-900 dark:text-slate-100 focus:outline-0 focus:ring-2 focus:ring-primary/50 border border-primary/20 bg-primary/5 focus:border-primary min-h-[100px] placeholder:text-slate-400 p-4 text-sm font-normal leading-relaxed" placeholder="End on a warm note..."></textarea>
+</label>
+</div>
+<!-- Reveal Delay Selector -->
+<div class="flex flex-col gap-4 py-4 px-1 border-t border-primary/10">
+<div class="flex flex-col gap-1">
+<h3 class="text-slate-900 dark:text-slate-100 text-base font-bold leading-tight tracking-tight">Reveal delay</h3>
+<p class="text-xs text-slate-500">Give your partner time to receive this with an open heart.</p>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 py-3 px-2 rounded-xl border border-primary/20 bg-primary/5 text-slate-900 dark:text-slate-100 text-sm font-semibold hover:bg-primary/10 active:bg-primary/20 transition-all">6h</button>
+<button class="flex-1 py-3 px-2 rounded-xl border border-primary text-primary bg-primary/10 text-sm font-bold shadow-sm ring-1 ring-primary/20">12h</button>
+<button class="flex-1 py-3 px-2 rounded-xl border border-primary/20 bg-primary/5 text-slate-900 dark:text-slate-100 text-sm font-semibold hover:bg-primary/10 active:bg-primary/20 transition-all">Tomorrow</button>
+<button class="flex-1 py-3 px-2 rounded-xl border border-primary/20 bg-primary/5 text-slate-900 dark:text-slate-100 text-sm font-semibold hover:bg-primary/10 active:bg-primary/20 transition-all">Custom</button></div>
+</div>
+<!-- Footer Action -->
+<div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md p-4 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md">
+<button class="w-full bg-primary text-white py-4 rounded-xl font-bold text-lg shadow-lg shadow-primary/30 hover:brightness-110 active:scale-[0.98] transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">send</span>
+                    Send with Intention
+                </button>
+</div>
+</div>
+</div>
+</body></html>
