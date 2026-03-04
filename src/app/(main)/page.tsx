@@ -21,16 +21,16 @@ export default function HomePage() {
         <div className="flex flex-col w-full h-full pb-32">
             {/* Header / Nav */}
             <header className="flex items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md sticky top-0 z-40 p-4 justify-between">
-                <div className="flex size-10 shrink-0 items-center justify-center rounded-full bg-primary/10">
+                <Link href="/settings" className="flex size-10 shrink-0 items-center justify-center rounded-full bg-primary/10 active:scale-95 transition-transform">
                     <span className="material-symbols-outlined text-primary">menu</span>
-                </div>
+                </Link>
                 <h2 className="text-charcoal dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center font-display">
                     HOME, <span className="serif-italic font-normal">Us.</span>
                 </h2>
                 <div className="flex w-10 items-center justify-end">
-                    <button className="flex size-10 items-center justify-center rounded-full bg-primary/10 text-primary">
+                    <Link href="/settings" className="flex size-10 items-center justify-center rounded-full bg-primary/10 text-primary active:scale-95 transition-transform">
                         <span className="material-symbols-outlined">person</span>
-                    </button>
+                    </Link>
                 </div>
             </header>
 
@@ -62,7 +62,7 @@ export default function HomePage() {
                     transition={{ delay: 0.4 }}
                     className="px-6 mb-8"
                 >
-                    <div className="bg-white/60 dark:bg-slate-800/40 border border-primary/10 rounded-xl p-4 flex items-center justify-between shadow-sm">
+                    <Link href="/letters" className="bg-white/60 dark:bg-slate-800/40 border border-primary/10 rounded-xl p-4 flex items-center justify-between shadow-sm active:scale-[0.98] transition-transform">
                         <div className="flex items-center gap-3">
                             <span className="text-xl">🌿</span>
                             <p className="text-charcoal dark:text-slate-200 text-sm font-medium">
@@ -70,7 +70,7 @@ export default function HomePage() {
                             </p>
                         </div>
                         <span className="material-symbols-outlined text-primary text-sm">arrow_forward_ios</span>
-                    </div>
+                    </Link>
                 </motion.section>
 
                 {/* Quick Access Grid */}
@@ -125,7 +125,7 @@ export default function HomePage() {
                         <span className="material-symbols-outlined text-soft-lavender">favorite</span>
                         A moment we’re holding
                     </h3>
-                    <div className="relative group">
+                    <Link href="/memories" className="relative group block active:scale-[0.98] transition-transform">
                         <div className="aspect-[4/3] w-full rounded-xl overflow-hidden shadow-lg bg-slate-800">
                             {/* eslint-disable-next-line @next/next/no-img-element */}
                             {highlightMemory ? (
@@ -144,7 +144,7 @@ export default function HomePage() {
                                 {highlightMemory?.date_taken ? new Date(highlightMemory.date_taken).toLocaleDateString() : 'Today, 8:45 AM'}
                             </p>
                         </div>
-                    </div>
+                    </Link>
                 </motion.section>
             </main>
         </div>

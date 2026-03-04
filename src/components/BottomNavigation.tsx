@@ -39,10 +39,10 @@ export function BottomNavigation() {
                         <span className="material-symbols-outlined">favorite</span>
                         <span className="text-[10px] font-bold">Us.</span>
                     </Link>
-                    <button className="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary transition-colors">
+                    <Link href="/settings" className={`flex flex-col items-center gap-1 transition-colors ${pathname.includes("/settings") ? "text-primary" : "text-slate-400 dark:text-slate-500 hover:text-primary"}`}>
                         <span className="material-symbols-outlined">person</span>
                         <span className="text-[10px] font-bold">Profile</span>
-                    </button>
+                    </Link>
                 </div>
             </nav>
         </div>

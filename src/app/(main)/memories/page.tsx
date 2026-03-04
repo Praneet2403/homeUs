@@ -1,18 +1,14 @@
 "use client";
 
-import { useEffect, useState, useRef } from "react";
+import { useEffect, useState } from "react";
 import { supabase } from "@/lib/supabase";
 import { motion, AnimatePresence } from "framer-motion";
-import imageCompression from 'browser-image-compression';
+import Link from "next/link";
 
 export default function MemoriesPage() {
     const [memories, setMemories] = useState<any[]>([]);
     const [loading, setLoading] = useState(true);
     const [userId, setUserId] = useState<string | null>(null);
-
-    // Upload states
-    const fileInputRef = useRef<HTMLInputElement>(null);
-    const [isUploading, setIsUploading] = useState(false);
 
     // Modal state
     const [selectedMemory, setSelectedMemory] = useState<any>(null);
@@ -37,72 +33,18 @@ export default function MemoriesPage() {
         setLoading(false);
     };
 
-    const handleUploadClick = () => {
-        fileInputRef.current?.click();
-    };
-
-    const handleFileChange = async (e: React.ChangeEvent<HTMLInputElement>) => {
-        const file = e.target.files?.[0];
-        if (!file || !userId) return;
-
-        setIsUploading(true);
-        try {
-            const compressed = await imageCompression(file, {
-                maxSizeMB: 0.3,
-                maxWidthOrHeight: 1080,
-                useWebWorker: true,
-                fileType: "image/webp"
-            });
-
-            const fileName = `${userId}-${Math.random().toString(36).substring(7)}.webp`;
-            const { error: uploadError } = await supabase.storage.from('letters').upload(`memories/${fileName}`, compressed);
-
-            if (uploadError) throw uploadError;
-
-            const { data: publicUrlData } = supabase.storage.from('letters').getPublicUrl(`memories/${fileName}`);
-
-            const { error: dbError } = await supabase.from('memories').insert({
-                uploader_id: userId,
-                image_url: publicUrlData.publicUrl,
-                caption: "A new memory...", // Default text
-                date_taken: new Date().toISOString().split('T')[0]
-            });
-
-            if (dbError) throw dbError;
-
-            // Refresh list
-            await fetchMemories();
-        } catch (err: any) {
-            alert("Error uploading: " + err.message);
-        } finally {
-            setIsUploading(false);
-            if (fileInputRef.current) fileInputRef.current.value = "";
-        }
-    };
 
     return (
         <div className="flex w-full min-h-screen flex-col bg-background-light dark:bg-background-dark font-display relative pb-24">
             {/* Header */}
             <header className="sticky top-0 z-30 flex items-center justify-between bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md p-6 border-b border-primary/5">
                 <h1 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100">HOME, Us.</h1>
-                <button
-                    onClick={handleUploadClick}
-                    disabled={isUploading}
-                    className="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary hover:bg-primary/20 transition-colors disabled:opacity-50"
+                <Link
+                    href="/memories/new"
+                    className="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary hover:bg-primary/20 transition-colors active:scale-95"
                 >
-                    {isUploading ? (
-                        <span className="material-symbols-outlined animate-spin text-sm">progress_activity</span>
-                    ) : (
-                        <span className="material-symbols-outlined">add</span>
-                    )}
-                </button>
-                <input
-                    type="file"
-                    ref={fileInputRef}
-                    className="hidden"
-                    accept="image/*"
-                    onChange={handleFileChange}
-                />
+                    <span className="material-symbols-outlined">add</span>
+                </Link>
             </header>
 
             {/* Memory Grid */}

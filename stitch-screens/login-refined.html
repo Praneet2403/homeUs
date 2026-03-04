@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#b09ae6",
+                        "background-light": "#F5F1EA",
+                        "background-dark": "#151121",
+                        "lavender": "#b09ae6",
+                        "sage": "#7a8a71"
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        body {
+            background-color: #F5F1EA;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="font-display text-slate-900 bg-background-light selection:bg-primary/20">
+<div class="relative min-h-screen flex flex-col items-center justify-center px-10 py-6">
+<!-- Header Section -->
+<div class="text-center mb-12">
+<h1 class="font-serif text-5xl md:text-6xl tracking-widest text-slate-800 uppercase mb-2">
+                HOME, <span class="italic lowercase text-primary font-normal">Us.</span>
+</h1>
+<p class="text-slate-600 font-light text-lg tracking-wide max-w-xs mx-auto mt-4">
+                Where We Slow Down and Listen to Each Other.
+            </p>
+</div>
+<!-- Center Card -->
+<div class="w-full glass-card rounded-xl p-8 shadow-sm max-w-sm">
+<div class="flex justify-center mb-8">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">bedtime</span>
+</div>
+</div>
+<form class="space-y-6">
+<div class="space-y-2">
+<label class="text-xs uppercase tracking-widest text-slate-500 font-medium ml-1">The Address</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 text-xl">mail</span>
+<input class="w-full bg-white/60 border-none rounded-lg py-4 pl-12 pr-4 text-slate-800 placeholder:text-slate-400 focus:ring-2 focus:ring-primary/30 transition-all duration-300" placeholder="your@email.com" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-xs uppercase tracking-widest text-slate-500 font-medium ml-1">The Key</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 text-xl">key</span>
+<input class="w-full bg-white/60 border-none rounded-lg py-4 pl-12 pr-4 text-slate-800 placeholder:text-slate-400 focus:ring-2 focus:ring-primary/30 transition-all duration-300" placeholder="••••••••" type="password"/>
+</div>
+</div>
+<button class="w-full bg-primary text-white font-medium py-4 rounded-lg hover:bg-primary/90 transition-all duration-300 shadow-md shadow-primary/20 flex items-center justify-center gap-2 group" type="submit">
+<span>Enter Our Space</span>
+<span class="material-symbols-outlined text-xl transition-transform group-hover:translate-x-1">east</span>
+</button>
+</form>
+<div class="mt-8 pt-6 border-t border-white/40 text-center">
+<p class="text-slate-500 text-sm italic">
+                    "A sanctuary built for two."
+                </p>
+</div>
+</div>
+<!-- Footer Note -->
+<div class="mt-12 text-center">
+<div class="flex items-center justify-center gap-2 text-slate-400 mb-2">
+<span class="material-symbols-outlined text-sm">group</span>
+<span class="text-xs uppercase tracking-widest font-medium">Shared Access</span>
+</div>
+<p class="text-slate-400 text-sm font-light">
+                This space is shared by two people only.
+            </p>
+</div>
+<!-- Aesthetic Elements -->
+<div class="fixed bottom-0 left-0 w-full h-1/3 -z-10 opacity-30 pointer-events-none">
+<div class="absolute bottom-[-10%] left-[-5%] w-[40%] aspect-square bg-primary/20 blur-[100px] rounded-full"></div>
+<div class="absolute bottom-[-5%] right-[-5%] w-[30%] aspect-square bg-sage/20 blur-[80px] rounded-full"></div>
+</div>
+</div>
+<!-- Background Image (Optional/Stylized) -->
+<div class="fixed inset-0 -z-20">
+<div class="w-full h-full opacity-5 mix-blend-multiply" data-alt="Subtle felt texture for warm tactile feel" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBH3KEY4x6JDcoZ1tuo1-4lBk2X5Rbj_blLRoZkjlpr1HGC4cxBNBauoAdc6oPoyZJ4k2NeRZ_1DxSINi2PiCobs6_g2RjP46pvZikKrKyXHhkQCUJ6FaGoc6hbNBc7AaaSNXiywjfpqU37LGaOyzwDw6Gcs7xhDgGQpJ8xwy-lFewJXs-FF_Ui9wkorVhdeCyckVG4dws6FZSYI76MojaYVp7glYIv36TwWPXTe6CH-NdLVIa-6OarcuNXH3llgenBQzAeWxW51Xk');">
+</div>
+</div>
+</body></html>

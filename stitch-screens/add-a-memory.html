@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#5e30e8",
+                        "background-light": "#F5F1EA",
+                        "background-dark": "#151121",
+                        "warm-gray": "#6c6388",
+                        "soft-ivory": "#FAF9F6"
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .filled-icon {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark min-h-screen font-display text-slate-900 dark:text-slate-100">
+<div class="max-w-md mx-auto min-h-screen flex flex-col bg-background-light dark:bg-background-dark shadow-xl">
+<!-- Header -->
+<div class="flex items-center px-6 py-8 justify-between">
+<button class="text-slate-900 dark:text-slate-100 hover:bg-primary/10 p-2 rounded-full transition-colors">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<h1 class="text-xl font-bold tracking-tight text-center flex-1">Add a Memory</h1>
+<div class="w-10"></div> <!-- Spacer for centering -->
+</div>
+<main class="flex-1 px-6 space-y-8">
+<!-- Image Preview Card -->
+<div class="group relative overflow-hidden rounded-xl bg-soft-ivory dark:bg-slate-800 border border-primary/10 shadow-sm transition-all hover:shadow-md">
+<div class="aspect-[4/3] w-full bg-slate-200 dark:bg-slate-700 flex flex-col items-center justify-center relative overflow-hidden">
+<div class="absolute inset-0 bg-cover bg-center opacity-80" data-alt="Soft focused photo of a warm living room interior" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDzrtdqaoRS9rF4N_LmqXI7DfqLJoT8rPC0bQA7sVShcFYZbB5cf1hn0a1E2LyYfONYK8oGDMJ8bDtBGjfLwZjPNi6h8KiDB0vDOgfFn_C26I3MMTKcVpIDI4joIrNuV3S7ysUPTQFLZ194Q85h6DuIlMElcWClBNF4dweRifTuvmNreqIlpcq3LN7WBMJkDCoFH5qJQJ67ZwRU8N7oP6wIZlsTxzfS7GpJI6Vz7zxQfbWwbvdCLR78OKya43QxBsV8M-A38n5HBfI')">
+</div>
+<!-- Overlay if no image or for interaction -->
+<div class="absolute inset-0 bg-black/5 flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-5xl opacity-0 group-hover:opacity-100 transition-opacity">add_a_photo</span>
+</div>
+</div>
+<div class="p-5 flex items-center justify-between">
+<div>
+<h3 class="font-bold text-slate-900 dark:text-slate-100">Memory Preview</h3>
+<p class="text-sm text-warm-gray dark:text-slate-400">Tap to change photo</p>
+</div>
+<button class="bg-primary hover:bg-primary/90 text-white px-5 py-2.5 rounded-full text-sm font-semibold transition-colors shadow-lg shadow-primary/20">
+                        Upload
+                    </button>
+</div>
+</div>
+<!-- Form Section -->
+<div class="space-y-6">
+<div class="space-y-3">
+<label class="block text-sm font-bold text-slate-800 dark:text-slate-200 ml-1">Caption</label>
+<textarea class="w-full min-h-[140px] p-5 rounded-xl border-none ring-1 ring-primary/10 focus:ring-2 focus:ring-primary bg-soft-ivory dark:bg-slate-800 text-slate-900 dark:text-slate-100 placeholder:text-warm-gray/60 resize-none transition-all shadow-sm" placeholder="What's the story behind this moment?"></textarea>
+</div>
+<div class="flex items-center gap-2 text-warm-gray dark:text-slate-400 italic px-1">
+<span class="material-symbols-outlined text-base">auto_awesome</span>
+<p class="text-sm">Small moments matter most.</p>
+</div>
+</div>
+<!-- Action Button -->
+<div class="pt-4 pb-12">
+<button class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl shadow-xl shadow-primary/25 transition-all active:scale-[0.98]">
+                    Save Memory
+                </button>
+</div>
+</main>
+<!-- Bottom Navigation -->
+<nav class="sticky bottom-0 w-full bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-t border-primary/5 px-6 pb-6 pt-3">
+<div class="flex justify-between items-center">
+<a class="flex flex-col items-center gap-1 text-warm-gray hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined filled-icon">favorite</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Memories</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-warm-gray hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Family</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-warm-gray hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold uppercase tracking-wider">Profile</span>
+</a>
+</div>
+</nav>
+</div>
+</body></html>

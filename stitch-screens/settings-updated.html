@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HOME, Us. - Settings</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#5e30e8", // Lavender/Purple
+                        "neutral-charcoal": "#1a1a1e",
+                        "background-light": "#fbfaff",
+                        "background-dark": "#151121",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<!-- Header -->
+<header class="sticky top-0 z-10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-6 py-6 flex items-center justify-between">
+<button class="w-10 h-10 flex items-center justify-center rounded-full bg-white dark:bg-slate-800 shadow-sm border border-primary/10">
+<span class="material-symbols-outlined text-primary">arrow_back</span>
+</button>
+<h1 class="text-xl font-bold tracking-tight text-neutral-charcoal dark:text-slate-100">Settings</h1>
+<div class="w-10"></div> <!-- Spacer for centering -->
+</header>
+<main class="flex-1 max-w-md mx-auto w-full px-6 pb-24">
+<!-- Brand Message Section -->
+<div class="mb-10 text-center">
+<div class="inline-flex items-center justify-center p-3 mb-4 rounded-2xl bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-3xl">favorite</span>
+</div>
+<h2 class="text-2xl font-bold text-neutral-charcoal dark:text-slate-100 mb-2">HOME, Us.</h2>
+<p class="text-sm font-medium text-slate-500 dark:text-slate-400 max-w-[220px] mx-auto italic">
+                "This space is private between two people."
+            </p>
+</div>
+<!-- Theme Section -->
+<section class="mb-10">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-primary text-xl">palette</span>
+<h3 class="text-sm font-bold uppercase tracking-widest text-slate-400">Appearance</h3>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<label class="group relative flex flex-col items-center gap-3 p-4 rounded-xl border-2 border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900 cursor-pointer transition-all hover:border-primary/30 has-[:checked]:border-primary has-[:checked]:bg-primary/5">
+<input checked="" class="sr-only" name="theme-toggle" type="radio"/>
+<span class="material-symbols-outlined text-2xl text-slate-400 group-has-[:checked]:text-primary">light_mode</span>
+<span class="text-sm font-semibold text-slate-600 dark:text-slate-300 group-has-[:checked]:text-primary">Light</span>
+<div class="absolute top-2 right-2 opacity-0 group-has-[:checked]:opacity-100">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span>
+</div>
+</label>
+<label class="group relative flex flex-col items-center gap-3 p-4 rounded-xl border-2 border-slate-100 dark:border-slate-800 bg-white dark:bg-slate-900 cursor-pointer transition-all hover:border-primary/30 has-[:checked]:border-primary has-[:checked]:bg-primary/5">
+<input class="sr-only" name="theme-toggle" type="radio"/>
+<span class="material-symbols-outlined text-2xl text-slate-400 group-has-[:checked]:text-primary">dark_mode</span>
+<span class="text-sm font-semibold text-slate-600 dark:text-slate-300 group-has-[:checked]:text-primary">Dark</span>
+<div class="absolute top-2 right-2 opacity-0 group-has-[:checked]:opacity-100">
+<span class="material-symbols-outlined text-primary text-sm">check_circle</span>
+</div>
+</label>
+</div>
+</section>
+<!-- Security Section -->
+<section class="mb-10">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-primary text-xl">shield_lock</span>
+<h3 class="text-sm font-bold uppercase tracking-widest text-slate-400">Security</h3>
+</div>
+<div class="space-y-3">
+<button class="w-full flex items-center justify-between p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm transition-active active:scale-[0.98]">
+<div class="flex items-center gap-4">
+<div class="p-2 rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-xl">key</span>
+</div>
+<span class="font-semibold text-neutral-charcoal dark:text-slate-200">Change password</span>
+</div>
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</button>
+<button class="w-full flex items-center justify-between p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm transition-active active:scale-[0.98]">
+<div class="flex items-center gap-4">
+<div class="p-2 rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-xl">fingerprint</span>
+</div>
+<span class="font-semibold text-neutral-charcoal dark:text-slate-200">Biometric login</span>
+</div>
+<div class="w-10 h-6 bg-slate-200 dark:bg-slate-700 rounded-full relative">
+<div class="absolute left-1 top-1 w-4 h-4 bg-white rounded-full"></div>
+</div>
+</button>
+</div>
+</section>
+<!-- Account Section -->
+<section class="mb-6">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-primary text-xl">person</span>
+<h3 class="text-sm font-bold uppercase tracking-widest text-slate-400">Account</h3>
+</div>
+<div class="space-y-3">
+<button class="w-full flex items-center justify-between p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm transition-active active:scale-[0.98]">
+<div class="flex items-center gap-4">
+<div class="p-2 rounded-lg bg-red-50 dark:bg-red-500/10 text-red-500">
+<span class="material-symbols-outlined text-xl">logout</span>
+</div>
+<span class="font-semibold text-neutral-charcoal dark:text-slate-200">Log out</span>
+</div>
+<span class="material-symbols-outlined text-slate-400">chevron_right</span>
+</button>
+</div>
+</section>
+<p class="text-center text-xs text-slate-400 mt-12 pb-8">
+            Version 2.4.0 (Beta) <br/> Crafted with love for you both.
+        </p>
+</main>
+<!-- Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white/80 dark:bg-background-dark/80 backdrop-blur-xl border-t border-slate-100 dark:border-slate-800 px-6 pb-8 pt-4 flex justify-around items-center">
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">chat_bubble</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Chat</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Gallery</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">settings</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Settings</span>
+</a>
+</nav>
+</body></html>
